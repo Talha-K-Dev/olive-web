@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fig &amp; Olive Charcuterie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--alt:#faf3f0;--ink:#2a2023;--mute:#6d5f62;--line:#eadcd8;--red:#c24444;--redt:#fff;--field:#fff;--dark:#2a1618;--darkt:#fbeeea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1214;--alt:#241719;--ink:#f6ebe8;--mute:#bfaaa8;--line:#3d2a2d;--field:#2a1a1d;--dark:#120a0c}}
+:root[data-theme="dark"]{--bg:#1b1214;--alt:#241719;--ink:#f6ebe8;--mute:#bfaaa8;--line:#3d2a2d;--field:#2a1a1d;--dark:#120a0c}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Hanken Grotesk",system-ui,sans-serif}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #e8a23a;outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.bar{background:var(--red);color:#fff;text-align:center;font-weight:600;font-size:.92rem;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1160px;margin:0 auto;padding:14px 24px}
+.logo{font-family:"Young Serif",Georgia,serif;font-size:1.55rem;text-decoration:none;color:var(--red)}
+nav{display:flex;gap:26px;font-weight:600;font-size:.88rem;letter-spacing:.04em;text-transform:uppercase}
+nav a{text-decoration:none}nav a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:var(--redt);border:0;border-radius:999px;padding:12px 26px;font:700 .92rem "Hanken Grotesk",sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.hero{position:relative;color:#fff;min-height:min(78vh,680px);display:grid;place-items:center;text-align:center;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(30,10,14,.55),rgba(30,10,14,.68))}
+.hero .t{position:relative;z-index:1;max-width:780px;padding:56px 24px}
+.pill{display:inline-block;background:#fff;color:var(--red);font-weight:700;font-size:.85rem;border-radius:999px;padding:6px 16px;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.9rem);margin-bottom:26px}
+.hero .btn{background:#fff;color:var(--red);padding:15px 34px}
+.hero small{display:block;margin-top:16px;opacity:.9}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;padding:18px 24px;background:var(--alt);font-weight:600;text-align:center}
+.trust span{color:var(--red)}
+section{padding:clamp(56px,9vw,96px) 0}
+.head{text-align:center;margin-bottom:44px}
+.head p{margin:8px 0 0;color:var(--red);font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);text-transform:lowercase}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:26px}
+.card{grid-column:span 2;display:flex;flex-direction:column;text-align:center}
+.card:nth-child(n+4){grid-column:span 3}
+.card .ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1}
+.card:nth-child(n+4) .ph{aspect-ratio:3/2}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tag{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font-weight:700;border-radius:999px;padding:4px 14px}
+.card h3{font-size:1.45rem;margin:16px 0 4px}
+.card p{margin:0 0 14px;color:var(--mute)}
+.card .btn{align-self:center;margin-top:auto}
+.split{background:var(--alt)}
+.split .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,6vw,72px);align-items:center}
+.split img{border-radius:14px;width:100%}
+.split h2{margin-bottom:16px}
+.split p{margin:0 0 14px;max-width:46ch}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;text-align:center;max-width:900px;margin:0 auto 36px}
+.steps b{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--red);color:#fff;font:400 1.5rem "Young Serif",serif}
+.steps h3{font-size:1.25rem;margin-bottom:4px}.steps p{margin:0;color:var(--mute)}
+.center{text-align:center}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.strip img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/2;border-radius:14px}
+.faq{max-width:760px;margin:0 auto}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font:400 1.25rem "Young Serif",Georgia,serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--red);font-size:1.6rem;line-height:1}
+details[open] summary:after{content:"\2212"}
+details p{margin:12px 0 0;color:var(--mute)}
+.marq{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:400 1.4rem "Young Serif",serif}
+.marq div{display:inline-block;animation:m 40s linear infinite}
+@keyframes m{to{transform:translateX(-50%)}}
+.order .box{max-width:760px;margin:0 auto}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;background:var(--field);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.err{color:var(--red);min-height:1.2em;margin:0;font-weight:600}
+form .btn{justify-self:start;padding:14px 34px}
+#out{display:none;margin-top:22px;background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:18px}
+#out pre{white-space:pre-wrap;font:inherit;margin:0 0 14px}
+footer{background:var(--dark);color:var(--darkt);padding:48px 0 32px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 60px;justify-content:space-between;align-items:center}
+footer .logo{color:#fff}
+footer p{margin:6px 0 0;opacity:.8}
+footer nav{flex-wrap:wrap;gap:12px 24px}
+@media (max-width:860px){
+nav{display:none}
+.grid{grid-template-columns:1fr 1fr;gap:18px}.card,.card:nth-child(n+4){grid-column:span 1}.card:nth-child(n+4) .ph{aspect-ratio:1/1}.card:last-child{grid-column:1/-1}
+.split .wrap,.steps{grid-template-columns:1fr}
+.two{grid-template-columns:1fr}
+.card h3{font-size:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marq div{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar">Now taking orders for boards and cups</div>
+<header><div class="in">
+<a class="logo" href="#top">Fig &amp; Olive</a>
+<nav><a href="#top">Home</a><a href="#boards">Boards</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#order">Contact</a></nav>
+<a class="btn" href="#order">Order</a>
+</div></header>
+<main id="top">
+<div class="hero">
+<img src="images/hero.jpg" alt="Extra large charcuterie board with salami roses, brie, fruit, nuts and fig jam">
+<div class="t">
+<span class="pill">Now accepting orders</span>
+<h1>Fresh cheese &amp; charcuterie boards, made to order</h1>
+<a class="btn" href="#boards">Shop boards</a>
+<small>Boards for 2 to 16 people, and cups for 1.</small>
+</div></div>
+<div class="trust"><div><span>&#10084;</span> Made fresh, arranged by hand</div><div><span>&#10084;</span> 6 premium cheeses on every board</div><div><span>&#10084;</span> Seasonal fruit &amp; accompaniments</div></div>
+
+<section id="boards"><div class="wrap">
+<div class="head"><p>Browse boards</p><h2>freshly made, ready to eat</h2></div>
+<div class="grid">
+<article class="card"><div class="ph"><img src="images/small-board.jpg" alt="Small charcuterie board" loading="lazy"><span class="tag">$75</span></div><h3>Small Board</h3><p>Serves 2 to 4 people</p><a class="btn" href="#order" data-item="Small Board">Order</a></article>
+<article class="card"><div class="ph"><img src="images/medium-board.jpg" alt="Medium charcuterie board" loading="lazy"><span class="tag">$150</span></div><h3>Medium Board</h3><p>Serves 4 to 6 people</p><a class="btn" href="#order" data-item="Medium Board">Order</a></article>
+<article class="card"><div class="ph"><img src="images/large-board.jpg" alt="Large charcuterie board with fig jam" loading="lazy"><span class="tag">$190</span></div><h3>Large Board</h3><p>Serves 8 to 10 people</p><a class="btn" href="#order" data-item="Large Board">Order</a></article>
+<article class="card"><div class="ph"><img src="images/xl-board.jpg" alt="Extra large charcuterie board with nuts and fig jam" loading="lazy"><span class="tag">$230</span></div><h3>Extra Large Board</h3><p>Serves 12 to 16 people</p><a class="btn" href="#order" data-item="Extra Large Board">Order</a></article>
+<article class="card"><div class="ph"><img src="images/cup.jpg" alt="Fig &amp; Olive charcuterie cup" loading="lazy"><span class="tag">$12</span></div><h3>Charcuterie Cup</h3><p>Single serving, minimum 10 cups per order</p><a class="btn" href="#order" data-item="Charcuterie Cups">Order</a></article>
+</div></div></section>
+
+<section class="split"><div class="wrap">
+<img src="images/feature.jpg" alt="Medium board with salami roses, brie and grapes" loading="lazy">
+<div>
+<h2>what’s on every board</h2>
+<p>Each board is a beautiful assortment of 6 premium cheeses, cured meats and seasonal gourmet accompaniments.</p>
+<p>Think salami roses, prosciutto ribbons, fresh berries, grapes, crackers and rosemary, arranged by hand.</p>
+<a class="btn" href="#order">Place an order</a>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<div class="head"><h2>easy to order</h2></div>
+<div class="steps">
+<div><b>1</b><h3>Pick a board</h3><p>Choose the size that fits your table.</p></div>
+<div><b>2</b><h3>Choose a date</h3><p>Tell us when you need it.</p></div>
+<div><b>3</b><h3>We confirm</h3><p>We get back to you with the details.</p></div>
+</div>
+<div class="strip"><img src="images/gallery-1.jpg" alt="Large board with fig jam and crackers" loading="lazy"><img src="images/gallery-2.jpg" alt="Small board with kiwi, berries and brie" loading="lazy"></div>
+</div></section>
+
+<section class="split" id="faq"><div class="wrap" style="display:block">
+<div class="head"><h2>a few questions, answered</h2></div>
+<div class="faq">
+<details><summary>What’s included in the boards?</summary><p>Every board has 6 premium cheeses, cured meats and seasonal gourmet accompaniments.</p></details>
+<details><summary>How many people does each board serve?</summary><p>Small serves 2 to 4, Medium 4 to 6, Large 8 to 10 and Extra Large 12 to 16. A Charcuterie Cup serves 1.</p></details>
+<details><summary>What’s the minimum order for cups?</summary><p>Cups are $12 each, with a minimum of 10 per order.</p></details>
+<details><summary>How do I order?</summary><p>Fill in the order form below. We’ll confirm availability and details with you.</p></details>
+</div></div></section>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="order" id="order"><div class="wrap">
+<div class="head"><h2>place an order</h2><p>Tell us what you need and when</p></div>
+<div class="box">
+<form id="f" novalidate>
+<div class="two"><label>First name<input id="fn" autocomplete="given-name"></label><label>Last name<input id="ln" autocomplete="family-name"></label></div>
+<div class="two"><label>Phone<input id="ph" type="tel" autocomplete="tel"></label><label>Email<input id="em" type="email" autocomplete="email"></label></div>
+<label>Item<select id="item"></select></label>
+<div class="two"><label>Quantity<input id="qty" type="number" min="1" value="1"></label><label>Date needed<input id="date" type="date"></label></div>
+<label>Message<textarea id="notes" rows="3" placeholder="Allergies, pickup or delivery, event details"></textarea></label>
+<p class="err" id="err" role="alert"></p>
+<button class="btn" type="submit">Create order request</button>
+</form>
+<div id="out"><pre id="msg"></pre><button class="btn" id="copy" type="button">Copy request</button></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><a class="logo" href="#top">Fig &amp; Olive</a><p>Charcuterie boards &amp; cups, made fresh</p></div>
+<nav><a href="#boards">Boards</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#order">Contact</a></nav>
+</div></footer>
+<script>
+var ORDER_EMAIL="";
+var items={"Charcuterie Cups":12,"Small Board":75,"Medium Board":150,"Large Board":190,"Extra Large Board":230};
+var sel=document.getElementById("item"),qty=document.getElementById("qty"),err=document.getElementById("err");
+Object.keys(items).forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=k+" ($"+items[k]+(k==="Charcuterie Cups"?" each, min 10":"")+")";sel.appendChild(o)});
+function minq(){var c=sel.value==="Charcuterie Cups";qty.min=c?10:1;if(+qty.value<qty.min)qty.value=qty.min}
+sel.addEventListener("change",minq);
+document.querySelectorAll("[data-item]").forEach(function(a){a.addEventListener("click",function(){sel.value=a.dataset.item;minq()})});
+document.getElementById("mq").textContent=Array(16).join("fig\u3030olive\u3030cheese\u3030charcuterie\u3030repeat\u3030");
+document.getElementById("f").addEventListener("submit",function(e){
+e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()};
+var n=(g("fn")+" "+g("ln")).trim();
+if(!g("fn")||!g("ln")||(!g("ph")&&!g("em"))){err.textContent="Enter your first and last name, and a phone number or email.";return}
+if(+qty.value<+qty.min){err.textContent="Charcuterie Cups have a minimum of 10 per order.";return}
+err.textContent="";
+var total=items[sel.value]*qty.value,d=g("date"),nt=g("notes");
+var t="Order request for Fig & Olive Charcuterie\n\nItem: "+sel.value+"\nQuantity: "+qty.value+"\nEstimated total: $"+total+"\nDate needed: "+(d||"Not set")+"\nName: "+n+"\nPhone: "+(g("ph")||"-")+"\nEmail: "+(g("em")||"-")+(nt?"\nMessage: "+nt:"");
+document.getElementById("msg").textContent=t;document.getElementById("out").style.display="block";
+if(ORDER_EMAIL){location.href="mailto:"+ORDER_EMAIL+"?subject="+encodeURIComponent("Order request")+"&body="+encodeURIComponent(t)}
+});
+document.getElementById("copy").addEventListener("click",function(){
+var b=this,t=document.getElementById("msg").textContent;
+try{navigator.clipboard.writeText(t).then(function(){b.textContent="Copied"},function(){b.textContent="Select the text above to copy"})}catch(x){b.textContent="Select the text above to copy"}
+});
+</script>
+</body>
+</html>
